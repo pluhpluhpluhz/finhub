@@ -1,0 +1,19 @@
+<button onclick="openIframe('https://gn-math.dev/')">Open Site in about:blank</button>
+
+<script>
+function openIframe(url) {
+  const win = window.open("about:blank", "_blank");
+  
+  // Remove default margins so the iframe fills the screen
+  win.document.body.style.margin = "0";
+  win.document.body.style.height = "100vh";
+  
+  const iframe = win.document.createElement("iframe");
+  iframe.style.border = "none";
+  iframe.style.width = "100%";
+  iframe.style.height = "100%";
+  iframe.src = url;
+  
+  win.document.body.appendChild(iframe);
+}
+</script>
